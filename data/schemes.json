@@ -1,0 +1,3071 @@
+[
+  {
+    "id": "SCH001",
+    "name": "Revised Model Skill Loan Scheme",
+    "category": "Skills & Employment",
+    "state": "All India",
+    "ministry": "Ministry of Skill Development and Entrepreneurship",
+    "government": "Central",
+    "description": "Credit for eligible training courses, including advanced skill development.",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "max_family_income": null,
+    "eligibility": [
+      "Admission to a qualifying skill programme; lender must confirm the course and borrower meet applicable conditions.",
+      "Coverage includes eligible NSQF courses and qualifying non-NSQF programmes."
+    ],
+    "benefits": [
+      "Collateral-free financing of up to ₹7.5 lakh, subject to lender appraisal."
+    ],
+    "required_documents": null,
+    "application_process": [
+      "Confirm course eligibility with the training provider.",
+      "Contact a participating bank or eligible lending institution for its application process."
+    ],
+    "official_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2037145&lang=2&reg=48",
+    "application_url": null,
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "PIB: revised Model Skill Loan Scheme launch, 25 July 2024",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2037145&lang=2&reg=48",
+        "detail": "Revised loan cap, collateral and participating lenders."
+      },
+      {
+        "title": "PIB: skill financing reforms",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217881&lang=1&reg=3",
+        "detail": "Expansion to non-NSQF courses and later credit guarantee reforms."
+      }
+    ],
+    "launch_date": "2024-07-25",
+    "max_loan_amount": 750000,
+    "collateral_required": false,
+    "verification_notes": "Do not use the original 2015 ₹1.5 lakh cap or repayment schedule as current rules. Lender terms and documentation need separate confirmation."
+  },
+  {
+    "id": "SCH002",
+    "name": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY 4.0)",
+    "category": "Skills & Employment",
+    "state": "All India",
+    "ministry": "Ministry of Skill Development and Entrepreneurship",
+    "government": "Central",
+    "description": "Industry-oriented training and recognition of existing occupational skills.",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "max_family_income": null,
+    "eligibility": [
+      "Indian nationality and valid Aadhaar are required under the ministry's programme page.",
+      "Meet the applicable occupational role's admission rules; prior experience is needed for the Recognition of Prior Learning route."
+    ],
+    "benefits": [
+      "Short-term skill courses, special projects and skills certification."
+    ],
+    "required_documents": [
+      "Aadhaar (for official registration only)"
+    ],
+    "application_process": [
+      "Consult the scheme page and identify the appropriate job-role course.",
+      "Check the training centre's registration requirements and available batches."
+    ],
+    "official_url": "https://www.msde.gov.in/offerings/schemes-and-services/details/pradhan-mantri-kaushal-vikas-yojana-4-0-pmkvy-4-0-2021-ITO3ATMtQWa",
+    "application_url": null,
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "MSDE: PMKVY 4.0 scheme page",
+        "url": "https://www.msde.gov.in/offerings/schemes-and-services/details/pradhan-mantri-kaushal-vikas-yojana-4-0-pmkvy-4-0-2021-ITO3ATMtQWa",
+        "detail": "Programme components and eligibility."
+      },
+      {
+        "title": "PMKVY 4.0 guidelines",
+        "url": "https://www.msde.gov.in/static/uploads/2024/04/PMKVY-4.0-Guidelines.pdf#page=33",
+        "detail": "Course-specific candidate requirements."
+      }
+    ],
+    "verification_notes": "No single age or educational threshold is applied in this dataset; current batches and programme year need confirmation."
+  },
+  {
+    "id": "SCH003",
+    "name": "Jan Shikshan Sansthan (JSS 2.0)",
+    "category": "Skills & Employment",
+    "state": "All India",
+    "ministry": "Ministry of Skill Development and Entrepreneurship",
+    "government": "Central",
+    "description": "Community-based vocational training for people with limited access to formal education and other eligible learners.",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "max_family_income": null,
+    "eligibility": [
+      "Target age group is generally 15–45; relaxations exist for eligible persons with disabilities and other deserving cases.",
+      "Targets learners with low literacy, school dropouts through class 12 and a limited graduate group.",
+      "Priority is given to women and disadvantaged communities."
+    ],
+    "benefits": [
+      "Local vocational training aimed at livelihoods and self-employment."
+    ],
+    "required_documents": null,
+    "application_process": [
+      "Identify a local Jan Shikshan Sansthan.",
+      "Contact the centre to confirm learner admission, course availability and age relaxation."
+    ],
+    "official_url": "https://msde.gov.in/sites/default/files/2023-09/JSS%20Schemes%20Guidelines%20V2.pdf#page=7",
+    "application_url": "https://jss.gov.in/",
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "JSS 2.0 guidelines, beneficiary section",
+        "url": "https://msde.gov.in/sites/default/files/2023-09/JSS%20Schemes%20Guidelines%20V2.pdf#page=7",
+        "detail": "Target groups, age and exceptions."
+      }
+    ],
+    "verification_notes": "15–45 is a general target range rather than an absolute machine-enforced exclusion; individual courses and centre availability vary.",
+    "age_notes": "Generally 15–45, with exceptions."
+  },
+  {
+    "id": "SCH004",
+    "name": "National Apprenticeship Promotion Scheme (NAPS-2)",
+    "category": "Apprenticeship",
+    "state": "All India",
+    "ministry": "Ministry of Skill Development and Entrepreneurship",
+    "government": "Central",
+    "description": "Supports workplace apprenticeship training and eligible stipend contributions.",
+    "min_age": 14,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "max_family_income": null,
+    "eligibility": [
+      "The usual statutory minimum apprenticeship age is 14; hazardous designated trades require age 18 or above.",
+      "Age at registration must be no more than 35 for government partial-stipend support under NAPS-2.",
+      "Trade, employer and educational prerequisites differ by opportunity."
+    ],
+    "benefits": [
+      "Practical workplace training; government contribution of up to 25% of stipend, capped at ₹1,500 per month for eligible apprentices."
+    ],
+    "required_documents": null,
+    "application_process": [
+      "Search eligible apprentice opportunities on the Apprenticeship India portal.",
+      "Review the employer's conditions and apply for a suitable trade."
+    ],
+    "official_url": "https://www.msde.gov.in/offerings/schemes-and-services/details/national-apprenticeship-promotion-scheme-naps-YjM4ATMtQWa?persona=Business-owner",
+    "application_url": "https://www.apprenticeshipindia.gov.in/",
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "MSDE: National Apprenticeship Promotion Scheme",
+        "url": "https://www.msde.gov.in/offerings/schemes-and-services/details/national-apprenticeship-promotion-scheme-naps-YjM4ATMtQWa?persona=Business-owner",
+        "detail": "Age conditions, stipend support and trade rules."
+      }
+    ],
+    "age_notes": "Hazardous trades: minimum 18. Maximum 35 applies to government contribution, not every apprenticeship.",
+    "verification_notes": "₹1,500 is the government contribution, not the total stipend; check current apprenticeship notice."
+  },
+  {
+    "id": "SCH005",
+    "name": "National Apprenticeship Training Scheme (NATS 2.0)",
+    "category": "Apprenticeship",
+    "state": "All India",
+    "ministry": "Ministry of Education",
+    "government": "Central",
+    "description": "Paid practical training for recent graduates, diploma holders and vocational pass-outs.",
+    "min_age": null,
+    "max_age": null,
+    "education": [
+      "Graduate",
+      "Diploma",
+      "12th Vocational"
+    ],
+    "employment_status": null,
+    "max_family_income": null,
+    "eligibility": [
+      "Candidates from relevant graduate, diploma or vocational streams may register.",
+      "Each establishment sets applicable discipline, passing year and other recruitment conditions."
+    ],
+    "benefits": [
+      "On-the-job experience spanning roughly six months to one year; stipend during training."
+    ],
+    "required_documents": null,
+    "application_process": [
+      "Register on NATS 2.0.",
+      "Find a relevant employer apprenticeship notice.",
+      "Check branch, graduation year and other conditions before applying."
+    ],
+    "official_url": "https://boatwr.education.gov.in/en/students/",
+    "application_url": "https://nats.education.gov.in/",
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "Board of Apprenticeship Training, Western Region: student information",
+        "url": "https://boatwr.education.gov.in/en/students/",
+        "detail": "Candidate groups, duration and NATS portal."
+      },
+      {
+        "title": "myScheme: National Scheme of Apprenticeship Training eligibility questionnaire",
+        "url": "https://rules.myscheme.gov.in/en/check-eligibility/nsat?source=myscheme",
+        "detail": "Graduate engineer, technician diploma and vocational pass-out groups; detailed page not fully readable."
+      }
+    ],
+    "verification_notes": "This is a training programme, not a guaranteed permanent job or an individual vacancy. Use the employer's current stipend and notification."
+  },
+  {
+    "id": "SCH006",
+    "name": "Prime Minister Internship Scheme (PMIS)",
+    "category": "Employment",
+    "state": "All India",
+    "ministry": "Ministry of Corporate Affairs",
+    "government": "Central",
+    "description": "Paid industry internships for youth through participating companies.",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "max_family_income": null,
+    "eligibility": [
+      "The 22 April 2026 announcement includes final-year undergraduate and postgraduate students aged 18–25.",
+      "Final-year students need an institute NOC confirming internships will not conflict with academic requirements.",
+      "Other eligibility conditions and exclusions continue to apply; check the current round."
+    ],
+    "benefits": [
+      "Structured paid internships; the April 2026 announcement specifies minimum financial assistance of ₹9,000 monthly."
+    ],
+    "required_documents": [
+      "Institution NOC for final-year student applicants"
+    ],
+    "application_process": [
+      "Review the current PMIS round and qualifications on the official portal.",
+      "Register and search for a suitable internship; submit applicable documents."
+    ],
+    "official_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254498&lang=2&reg=3",
+    "application_url": "https://pminternship.mca.gov.in/",
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "PIB: expansion of pilot eligibility, 22 April 2026",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254498&lang=2&reg=3",
+        "detail": "New final-year student eligibility, age, NOC and assistance."
+      },
+      {
+        "title": "PIB: earlier pilot rules (historical)",
+        "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025321524001.pdf#page=3",
+        "detail": "Earlier pilot exclusions; newer applicable rules take precedence."
+      }
+    ],
+    "age_notes": "18–25 for the expanded final-year route under the 2026 announcement; verify age rules for other routes.",
+    "verification_notes": "Do not infer that every 18–25-year-old qualifies or that applications are open today. The 2026 announcement updates the earlier pilot age and assistance."
+  },
+  {
+    "id": "SCH007",
+    "name": "Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY), Part A",
+    "category": "Employment",
+    "state": "All India",
+    "ministry": "Ministry of Labour and Employment / EPFO",
+    "government": "Central",
+    "description": "Employment-linked incentive for eligible people newly joining the formal workforce.",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": "Employed",
+    "max_family_income": null,
+    "eligibility": [
+      "First-time EPF contributor joining within the scheme registration window, 1 August 2025 to 31 July 2027.",
+      "Monthly wage threshold and required service, EPF contributions and authentication conditions must be met.",
+      "Second instalment includes a financial literacy requirement."
+    ],
+    "benefits": [
+      "One-time employee incentive equivalent to one month's EPF wage, limited to ₹15,000 and paid in instalments."
+    ],
+    "required_documents": null,
+    "application_process": [
+      "Confirm first-time EPF membership and eligibility with the employer.",
+      "Use official EPFO/UMANG guidance to complete applicable steps."
+    ],
+    "official_url": "https://pmvbry.epfindia.gov.in/wp-content/themes/epfo-child/assets/images/PMVBRY-Final.pdf#page=6",
+    "application_url": "https://pmvbry.epfindia.gov.in/",
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "EPFO: PM-VBRY operational guidelines",
+        "url": "https://pmvbry.epfindia.gov.in/wp-content/themes/epfo-child/assets/images/PMVBRY-Final.pdf#page=6",
+        "detail": "First-time employee definition and registration window."
+      },
+      {
+        "title": "PIB: employee and employer incentive framework",
+        "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2292862&lang=2&reg=48",
+        "detail": "Wage eligibility and instalment conditions."
+      }
+    ],
+    "max_monthly_wage": 100000,
+    "scheme_period_start": "2025-08-01",
+    "scheme_period_end": "2027-07-31",
+    "verification_notes": "This is an employment incentive, not a job listing or unconditional unemployment payment."
+  },
+  {
+    "id": "SCH008",
+    "name": "PM-Vidyalaxmi",
+    "category": "Education Loans",
+    "state": "All India",
+    "ministry": "Ministry of Education",
+    "government": "Central",
+    "description": "Education finance for students admitted to qualifying higher education institutions.",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "max_family_income": null,
+    "eligibility": [
+      "Admission to a Quality Higher Educational Institution included in the scheme's current list.",
+      "For the 3% interest subsidy specifically, annual family income must be at most ₹8 lakh; selection and other conditions apply."
+    ],
+    "benefits": [
+      "Access to education loans; eligible selected students may obtain 3% interest assistance on loans up to ₹10 lakh."
+    ],
+    "required_documents": [
+      "Student identity and address documents",
+      "Qualifying marksheets",
+      "Admission letter and fee schedule",
+      "Entrance result, where applicable",
+      "Income certificate for interest support"
+    ],
+    "application_process": [
+      "Confirm the admitted institution is listed as eligible.",
+      "Use the official PM-Vidyalaxmi loan and subvention portal; follow bank instructions."
+    ],
+    "official_url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/Citizen_Charter_HE_2025.pdf#page=20",
+    "application_url": null,
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "Ministry of Education: Citizen Charter 2025, PM-Vidyalaxmi",
+        "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/Citizen_Charter_HE_2025.pdf#page=20",
+        "detail": "Institution criteria, income-linked interest benefit and document checklist."
+      },
+      {
+        "title": "Ministry of Education: 2024–25 annual report",
+        "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/document-reports/MoE_AR_En.pdf#page=227",
+        "detail": "Unified education loan and subvention portal."
+      }
+    ],
+    "interest_subsidy_max_family_income": 800000,
+    "interest_subsidy_eligible_loan_cap": 1000000,
+    "verification_notes": "₹8 lakh is the interest-subsidy income limit, not a universal education-loan eligibility cap. The ₹10 lakh figure relates to interest support, not the maximum possible education loan."
+  },
+  {
+    "id": "SCH009",
+    "name": "PM-USP Central Sector Scholarship for College and University Students (CSSS)",
+    "category": "Scholarships",
+    "state": "All India",
+    "ministry": "Ministry of Education",
+    "government": "Central",
+    "description": "Merit- and income-based scholarship for regular higher education.",
+    "min_age": null,
+    "max_age": null,
+    "education": [
+      "12th Pass",
+      "Undergraduate"
+    ],
+    "employment_status": "Student",
+    "max_family_income": 450000,
+    "eligibility": [
+      "For fresh applicants: above the 80th percentile of successful class XII candidates in the relevant board stream.",
+      "Annual family income must not exceed ₹4.5 lakh; regular study is required.",
+      "Diploma, gap-year after class XII and other scholarship restrictions were specified in the 2025–26 FAQ."
+    ],
+    "benefits": [
+      "2025–26 FAQ lists ₹12,000 annually for the first three graduation years; ₹20,000 at eligible later stages, including fourth year of BE/BTech."
+    ],
+    "required_documents": null,
+    "application_process": [
+      "Check the current academic year's CSSS notice.",
+      "Apply through the National Scholarship Portal when applications open."
+    ],
+    "official_url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/FAQs_PM_USP2526.pdf#page=1",
+    "application_url": "https://scholarships.gov.in/",
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "Ministry of Education: CSSS 2025–26 FAQ",
+        "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/FAQs_PM_USP2526.pdf#page=1",
+        "detail": "Fresh application conditions and stage-specific awards."
+      }
+    ],
+    "verification_notes": "The cited detailed FAQ applies to 2025–26. Recheck updated 2026–27 simultaneous scholarship rules and deadlines before confirming eligibility."
+  },
+  {
+    "id": "SCH010",
+    "name": "PM-USP Central Sector Interest Subsidy Scheme (CSIS)",
+    "category": "Education Loans",
+    "state": "All India",
+    "ministry": "Ministry of Education",
+    "government": "Central",
+    "description": "Interest assistance on qualifying education loans for professional and technical education in India.",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "max_family_income": 450000,
+    "eligibility": [
+      "Annual gross parental or family income at most ₹4.5 lakh.",
+      "Education loan under the Indian Banks' Association model loan scheme for a qualifying professional or technical course.",
+      "Institution or programme must meet accreditation or regulatory recognition requirements."
+    ],
+    "benefits": [
+      "Full interest subsidy for the eligible loan's moratorium period, subject to scheme conditions."
+    ],
+    "required_documents": [
+      "Income certificate from competent state authority"
+    ],
+    "application_process": [
+      "Check the eligible course and institution list.",
+      "Ask the education-loan lender about the CSIS process and provide verified income documentation."
+    ],
+    "official_url": "https://www.education.gov.in/sites/upload_files/mhrd/files/document-reports/pncftis2.pdf#page=1",
+    "application_url": null,
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "Ministry of Education: public notice, 25 February 2026",
+        "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/document-reports/pncftis2.pdf#page=1",
+        "detail": "Income ceiling, courses and accreditation."
+      },
+      {
+        "title": "Ministry of Education: Citizen Charter 2025",
+        "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/Citizen_Charter_HE_2025.pdf#page=17",
+        "detail": "Income proof and education loan conditions."
+      }
+    ],
+    "verification_notes": "Subsidy covers eligible moratorium interest, not principal or every loan expense."
+  },
+  {
+    "id": "SCH011",
+    "name": "AICTE Pragati Scholarship",
+    "category": "Scholarships",
+    "state": "All India",
+    "ministry": "All India Council for Technical Education (Ministry of Education)",
+    "government": "Central",
+    "description": "Financial assistance for women entering eligible technical degree or diploma programmes.",
+    "min_age": null,
+    "max_age": null,
+    "education": [
+      "Undergraduate",
+      "Diploma"
+    ],
+    "employment_status": "Student",
+    "max_family_income": 800000,
+    "eligibility": [
+      "Girl students entering first year of an AICTE-approved degree/diploma programme or second year through lateral entry.",
+      "Family income ceiling of ₹8 lakh under the cited guidelines; up to two girls per family.",
+      "Other merit, award and current academic-year conditions apply."
+    ],
+    "benefits": [
+      "Support for technical education expenses; confirm the current annual scholarship amount on NSP."
+    ],
+    "required_documents": [
+      "Valid income certificate"
+    ],
+    "application_process": [
+      "Check the latest AICTE Pragati notice on NSP.",
+      "Complete the relevant application and institution verification."
+    ],
+    "official_url": "https://webscte.co.in/assets/pdf_2020/AICTE%20Pragati%20Scheme%20Guidelines.pdf#page=2",
+    "application_url": "https://scholarships.gov.in/",
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "AICTE guidelines hosted by West Bengal technical education body",
+        "url": "https://webscte.co.in/assets/pdf_2020/AICTE%20Pragati%20Scheme%20Guidelines.pdf#page=2",
+        "detail": "Entry year, family limit and income."
+      },
+      {
+        "title": "Ministry of Education: scholarship reporting",
+        "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/Annexure%20LSUQ%20No.3690.pdf#page=33",
+        "detail": "2024–25 scholarship reporting."
+      }
+    ],
+    "gender": "Female",
+    "verification_notes": "Guidelines are historical; award amount and current cycle are not verified."
+  },
+  {
+    "id": "SCH012",
+    "name": "AICTE Saksham Scholarship",
+    "category": "Scholarships",
+    "state": "All India",
+    "ministry": "All India Council for Technical Education (Ministry of Education)",
+    "government": "Central",
+    "description": "Technical education assistance for students with disabilities.",
+    "min_age": null,
+    "max_age": null,
+    "education": [
+      "Undergraduate",
+      "Diploma"
+    ],
+    "employment_status": "Student",
+    "max_family_income": 800000,
+    "eligibility": [
+      "Admission to an AICTE-approved degree or diploma course, in first year or second year through lateral entry.",
+      "Disability of at least 40% and family income ceiling of ₹8 lakh are specified in the cited guidelines."
+    ],
+    "benefits": [
+      "The cited guidelines provide ₹50,000 per year toward educational expenses, with duration depending on course and entry stage."
+    ],
+    "required_documents": [
+      "Valid income certificate",
+      "Disability certificate"
+    ],
+    "application_process": [
+      "Consult the current Saksham application and eligibility notice.",
+      "Submit through NSP during the applicable cycle."
+    ],
+    "official_url": "https://webscte.co.in/assets/pdf_2020/AICTE%20Saksham%20Scheme%20guidelines.pdf#page=2",
+    "application_url": "https://scholarships.gov.in/",
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "AICTE Saksham guidelines, hosted by technical education body",
+        "url": "https://webscte.co.in/assets/pdf_2020/AICTE%20Saksham%20Scheme%20guidelines.pdf#page=2",
+        "detail": "Disability, income and award conditions."
+      },
+      {
+        "title": "Ministry of Education 2024–25 annual report",
+        "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/document-reports/MoE_AR_En.pdf#page=383",
+        "detail": "Recent reporting of Saksham awards."
+      }
+    ],
+    "min_disability_percent": 40,
+    "verification_notes": "Confirm latest income wording, award and current cycle before final eligibility decisions."
+  },
+  {
+    "id": "SCH013",
+    "name": "AICTE Swanath Scholarship",
+    "category": "Scholarships",
+    "state": "All India",
+    "ministry": "All India Council for Technical Education (Ministry of Education)",
+    "government": "Central",
+    "description": "Support for technical students affected by parental loss or service-related bereavement.",
+    "min_age": null,
+    "max_age": null,
+    "education": [
+      "Undergraduate",
+      "Diploma"
+    ],
+    "employment_status": "Student",
+    "max_family_income": 800000,
+    "eligibility": [
+      "Applicant belongs to at least one qualifying group: orphan, student who lost either or both parents to COVID-19, or child of armed forces/central paramilitary personnel killed in action.",
+      "Regular degree or diploma study in AICTE-approved institution/course.",
+      "Cited guidelines set family income at no more than ₹8 lakh and restrictions on other scholarships."
+    ],
+    "benefits": [
+      "Ministry annual report describes scholarship assistance of up to ₹50,000."
+    ],
+    "required_documents": null,
+    "application_process": [
+      "Review the current Swanath scholarship notice and category-specific evidence checklist.",
+      "Apply through the National Scholarship Portal when the window is available."
+    ],
+    "official_url": "https://www.education.gov.in/sites/upload_files/mhrd/files/document-reports/MoE_AR_En.pdf#page=383",
+    "application_url": "https://scholarships.gov.in/",
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "Ministry of Education: annual report 2024–25",
+        "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/document-reports/MoE_AR_En.pdf#page=383",
+        "detail": "Beneficiary groups and assistance."
+      },
+      {
+        "title": "AICTE Swanath FAQ copy hosted by technical education department",
+        "url": "https://dteapengg.in/Documents/NOTIFICATIONS/2024-08-25%20Lr%20to%20Principals%20on%20NSP%20Scholarships%20and%20OTR_20240827_042606.pdf#page=81",
+        "detail": "Income, study and eligibility requirements."
+      }
+    ],
+    "verification_notes": "Eligibility requires evidence for a qualifying group; do not infer it from income or degree alone."
+  },
+  {
+    "id": "SCH014",
+    "name": "Prime Minister's Employment Generation Programme (PMEGP)",
+    "category": "Business & Entrepreneurship",
+    "state": "All India",
+    "ministry": "Ministry of Micro, Small and Medium Enterprises",
+    "government": "Central",
+    "description": "Credit-linked subsidy support for establishing qualifying non-farm microenterprises.",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "max_family_income": null,
+    "eligibility": [
+      "New-enterprise individual applicants must be over 18.",
+      "No income ceiling for assistance under the cited guidelines.",
+      "Class VIII minimum for manufacturing projects above ₹10 lakh or service/business projects above ₹5 lakh.",
+      "New-unit and previous subsidy restrictions apply; separate rules exist for upgradation."
+    ],
+    "benefits": [
+      "Subsidy-linked bank finance; eligible new-unit project cost ceilings of ₹50 lakh (manufacturing) and ₹20 lakh (business/service) for subsidy purposes."
+    ],
+    "required_documents": null,
+    "application_process": [
+      "Prepare the eligible project proposal.",
+      "Use the official PMEGP portal for application and lender assessment."
+    ],
+    "official_url": "https://www.msme.gov.in/offerings/schemes-and-services/details/prime-minister-employment-generation-programme-and-other-credit-support-schemes-1-MDMzETMtQWa",
+    "application_url": "https://www.kviconline.gov.in/pmegpeportal/",
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "MSME: PMEGP programme description",
+        "url": "https://www.msme.gov.in/offerings/schemes-and-services/details/prime-minister-employment-generation-programme-and-other-credit-support-schemes-1-MDMzETMtQWa",
+        "detail": "Current listed project limits."
+      },
+      {
+        "title": "MSME: revised PMEGP guidelines",
+        "url": "https://www.msme.gov.in/static/uploads/2025/06/a5d3bb85a742c20836cca93360cdd62e.pdf#page=5",
+        "detail": "Project subsidy limits and income rules."
+      },
+      {
+        "title": "KVIC: PMEGP eligibility guidelines",
+        "url": "https://www.kviconline.gov.in/pmegpeportal/pmegpeportaltutorialdoc/PMEGP%20guidelines_pmegpeportal.pdf#page=2",
+        "detail": "Individual age and conditional education rules; older financial limits superseded."
+      }
+    ],
+    "verification_notes": "The revised guidelines identify continuation through FY2025–26; check current continuation/funding and application status. No subsidy amount is guaranteed."
+  },
+  {
+    "id": "SCH015",
+    "name": "Pradhan Mantri MUDRA Yojana (PMMY)",
+    "category": "Business & Entrepreneurship",
+    "state": "All India",
+    "ministry": "Ministry of Finance, Department of Financial Services",
+    "government": "Central",
+    "description": "Institutional microenterprise credit for income-generating activities.",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "max_family_income": null,
+    "eligibility": [
+      "Income-generating microenterprise in eligible manufacturing, trading, services or allied agricultural activities.",
+      "Tarun Plus is restricted to borrowers who successfully repaid an earlier Tarun loan.",
+      "Lender appraisal and category-specific rules apply."
+    ],
+    "benefits": [
+      "Shishu: up to ₹50,000; Kishor: above ₹50,000 to ₹5 lakh; Tarun: above ₹5 lakh to ₹10 lakh; Tarun Plus: above ₹10 lakh to ₹20 lakh."
+    ],
+    "required_documents": null,
+    "application_process": [
+      "Choose the suitable loan category based on business needs and prior loan history.",
+      "Approach an eligible bank, NBFC or microfinance institution for appraisal."
+    ],
+    "official_url": "https://financialservices.gov.in/sites/default/files/2026-05/DFS-ANNUAL-REPORT-ENGLISH-2025-26.pdf#page=38",
+    "application_url": null,
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "Department of Financial Services: annual report 2025–26",
+        "url": "https://financialservices.gov.in/sites/default/files/2026-05/DFS-ANNUAL-REPORT-ENGLISH-2025-26.pdf#page=38",
+        "detail": "Loan categories, eligibility for Tarun Plus and lender types."
+      },
+      {
+        "title": "Department of Financial Services: PMMY search result",
+        "url": "https://www.financialservices.gov.in/search?page=1&search_api_fulltext=Bank+Loan+Clearance+ICP",
+        "detail": "Collateral-free microenterprise financing and loan categories."
+      }
+    ],
+    "max_loan_amount": 2000000,
+    "verification_notes": "₹20 lakh is conditional on the Tarun Plus route; not an entitlement for first-time borrowers."
+  },
+  {
+    "id": "SCH016",
+    "name": "PM Vishwakarma",
+    "category": "Business & Entrepreneurship",
+    "state": "All India",
+    "ministry": "Ministry of Micro, Small and Medium Enterprises",
+    "government": "Central",
+    "description": "Recognition, skills and enterprise assistance for traditional self-employed artisans.",
+    "min_age": 18,
+    "max_age": null,
+    "education": null,
+    "employment_status": "Self-employed",
+    "max_family_income": null,
+    "eligibility": [
+      "At least 18 years old, self-employed in the informal sector in one of the 18 notified traditional trades.",
+      "Only one person in a family may receive benefits; government employees and their families are excluded.",
+      "Restrictions apply to similar government business loans in the previous five years, with specified exceptions for repaid MUDRA/SVANidhi loans."
+    ],
+    "benefits": [
+      "Skill development and credit support; eligible enterprise loans up to ₹3 lakh in two stages at a concessional 5% rate."
+    ],
+    "required_documents": null,
+    "application_process": [
+      "Visit a Common Service Centre for official registration.",
+      "Complete local and district verification and screening.",
+      "Complete training and other required steps before applying for loan components."
+    ],
+    "official_url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159998&lang=1&reg=1",
+    "application_url": "https://www.pmvishwakarma.gov.in/",
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "PIB: PM Vishwakarma scheme note",
+        "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159998&lang=1&reg=1",
+        "detail": "Trade list, eligibility exclusions, registration and credit terms."
+      }
+    ],
+    "max_loan_amount": 300000,
+    "verification_notes": "Not a general-purpose business loan; check the specific notified traditional occupation."
+  },
+  {
+    "id": "SCH017",
+    "name": "Mukhyamantri Yuva Udyami Vikas Abhiyan (CM-YUVA)",
+    "category": "Business & Entrepreneurship",
+    "state": "Uttar Pradesh",
+    "ministry": "Uttar Pradesh Department of MSME and Export Promotion",
+    "government": "State",
+    "description": "Supports young Uttar Pradesh entrepreneurs establishing microenterprises.",
+    "min_age": 21,
+    "max_age": 40,
+    "education": null,
+    "employment_status": null,
+    "max_family_income": null,
+    "eligibility": [
+      "Permanent resident of Uttar Pradesh, 21–40 years old.",
+      "Minimum class VIII or equivalent; government training receives priority.",
+      "Applicant should not already receive another central or state loan subsidy; check training and project conditions."
+    ],
+    "benefits": [
+      "First-phase loan up to ₹5 lakh with full interest subsidy for four years; UP portal also lists margin subsidy and collateral-free support."
+    ],
+    "required_documents": [
+      "Identity proof",
+      "Age proof",
+      "Training certificate, where applicable",
+      "Project report"
+    ],
+    "application_process": [
+      "Register or sign in to the Directorate of Industries portal.",
+      "Choose CM-YUVA, complete the details and upload supporting documents."
+    ],
+    "official_url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-udyami-vikas-abhiyan",
+    "application_url": "https://www.diupmsme.upsdc.gov.in",
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "UP MSME official scheme listing",
+        "url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-udyami-vikas-abhiyan",
+        "detail": "Age, residency, education, phase-wise assistance and application."
+      },
+      {
+        "title": "UP MSME CM-YUVA detailed listing",
+        "url": "https://msme1connect.up.gov.in/scheme-list/-mukhyamantri-yuva-udyami-vikas-abhiyan-yojana-%28cm-yuva%29",
+        "detail": "Loan subsidy restriction and documentation."
+      }
+    ],
+    "max_loan_amount": 500000,
+    "verification_notes": "The ₹5 lakh cap refers to phase 1; do not present phase 2 assistance as an automatic first loan."
+  },
+  {
+    "id": "SCH018",
+    "name": "Mukhyamantri Abhyudaya Yojana",
+    "category": "Exam Preparation",
+    "state": "Uttar Pradesh",
+    "ministry": "Uttar Pradesh Social Welfare Department",
+    "government": "State",
+    "description": "Free competitive-exam coaching and guidance for aspiring students and youth in Uttar Pradesh.",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "max_family_income": null,
+    "eligibility": [
+      "Intended for youth seeking competitive-exam preparation.",
+      "Exam-specific qualification, local admission/selection and current centre requirements must be verified."
+    ],
+    "benefits": [
+      "Free coaching, subject guidance and exam preparation support at programme centres."
+    ],
+    "required_documents": null,
+    "application_process": [
+      "Contact the district social welfare office or current Abhyudaya coaching centre.",
+      "Check the relevant examination batch admission process."
+    ],
+    "official_url": "https://information.up.gov.in/sites/default/files/press-release/English-PN-CM-Abhyudaya%20Yojana-15%20February%2C%202021.pdf#page=1",
+    "application_url": null,
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "UP Information Department: scheme launch and coaching objectives",
+        "url": "https://information.up.gov.in/sites/default/files/press-release/English-PN-CM-Abhyudaya%20Yojana-15%20February%2C%202021.pdf#page=1",
+        "detail": "Free coaching for youth."
+      },
+      {
+        "title": "UP Information Department: November 2026 update",
+        "url": "https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_22ab1f18-c43c-47f4-aa17-cc2f839f1734.pdf#page=1",
+        "detail": "Recent operation of coaching centres."
+      }
+    ],
+    "verification_notes": "No universal age, income threshold, application link or open date verified for this record. Do not treat coaching availability as admission."
+  },
+  {
+    "id": "SCH019",
+    "name": "Uttar Pradesh Post-Matric Scholarship and Fee Reimbursement",
+    "category": "Scholarships",
+    "state": "Uttar Pradesh",
+    "ministry": "Uttar Pradesh Social Welfare, Backward Classes Welfare, Minority Welfare and Tribal Development departments",
+    "government": "State",
+    "description": "Scholarship and eligible fee reimbursement administered through the UP scholarship portal.",
+    "min_age": null,
+    "max_age": null,
+    "education": [
+      "11th Pass",
+      "12th Pass",
+      "Undergraduate",
+      "Postgraduate",
+      "Diploma"
+    ],
+    "employment_status": "Student",
+    "max_family_income": null,
+    "eligibility": [
+      "Eligible post-matric learners in the applicable UP scholarship category.",
+      "Category, domicile, income, course and institution requirements must be checked against current notices; there is no single income threshold in this dataset."
+    ],
+    "benefits": [
+      "Scholarship and/or eligible fee reimbursement, subject to departmental rules and verification."
+    ],
+    "required_documents": null,
+    "application_process": [
+      "Check the current timetable and category-specific rules.",
+      "Complete one-time registration and the appropriate fresh or renewal application.",
+      "Follow institute and department verification requirements."
+    ],
+    "official_url": "https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_ce8f0109-428e-4e3e-b336-021544e0c8b7.pdf#page=4",
+    "application_url": "https://scholarship.up.gov.in/",
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "UP Information Department: 2025–26 post-matric payment decision",
+        "url": "https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_ce8f0109-428e-4e3e-b336-021544e0c8b7.pdf#page=4",
+        "detail": "Departmental coverage and payment verification problems."
+      },
+      {
+        "title": "NIC UP: SAKSHAM scholarship portal presentation",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3296472c9542ad4d4788d543508116cbc/uploads/2021/09/2025112495.pdf#page=29",
+        "detail": "Scholarship categories, online submission and verification."
+      },
+      {
+        "title": "University of Lucknow: UP scholarship OTR notice",
+        "url": "https://www.lkouniv.ac.in/site/writereaddata/UploadNews/pdf/C_202507161416211014.pdf#page=2",
+        "detail": "OTR required from academic year 2025–26."
+      }
+    ],
+    "verification_notes": "The record represents the post-matric programme family; category-specific sub-schemes should be split into separate rules later. No application window is asserted."
+  },
+  {
+    "id": "SCH020",
+    "name": "PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi)",
+    "category": "Business & Entrepreneurship",
+    "state": "All India",
+    "ministry": "Ministry of Housing and Urban Affairs / Department of Financial Services",
+    "government": "Central",
+    "description": "Working-capital loans and financial inclusion support for eligible street vendors.",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "max_family_income": null,
+    "eligibility": [
+      "Applicant must qualify as a street vendor in the programme's covered areas.",
+      "Official identification, vending evidence or applicable recommendation process is required; later loan stages require previous repayment."
+    ],
+    "benefits": [
+      "Collateral-free loan stages up to ₹15,000, ₹25,000 and ₹50,000; 7% interest subsidy on timely repayment under scheme rules."
+    ],
+    "required_documents": null,
+    "application_process": [
+      "Confirm vendor recognition or applicable letter-of-recommendation route with local authority.",
+      "Use the official NCS-linked scheme resources or participating lender for application.",
+      "Check repayment eligibility before applying for a subsequent tranche."
+    ],
+    "official_url": "https://ncs.gov.in/pmStreetVendorScheme",
+    "application_url": null,
+    "last_verified": "2026-12-17",
+    "status": "partially_verified",
+    "application_status": "not_verified",
+    "application_start": null,
+    "application_end": null,
+    "eligibility_check": "manual_review_required",
+    "sources": [
+      {
+        "title": "National Career Service: PM SVANidhi scheme guide",
+        "url": "https://ncs.gov.in/pmStreetVendorScheme",
+        "detail": "Revised benefits, vendor-focused access and repayment conditions."
+      },
+      {
+        "title": "PIB: cabinet restructuring, 27 August 2025",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2161157&lang=1&reg=3",
+        "detail": "Revised programme and lending horizon through March 2030."
+      }
+    ],
+    "max_loan_amount": 50000,
+    "scheme_period_end": "2030-03-31",
+    "verification_notes": "Loan amounts are sequential tranches, not a lump-sum grant; no current individual application window asserted."
+  },
+  {
+    "id": "SCH021",
+    "name": "PM Shram Yogi Maan-Dhan (PM-SYM)",
+    "category": "Pensions",
+    "state": "All India",
+    "description": "Contributory pension for unorganised workers.",
+    "eligibility": [
+      "Check monthly earnings, occupation and exclusion from other social security systems."
+    ],
+    "benefits": [
+      "Contributory pension for unorganised workers"
+    ],
+    "education": null,
+    "employment_status": null,
+    "min_age": 18,
+    "max_age": 40,
+    "required_documents": [],
+    "application_process": [],
+    "official_url": "https://www.eshram.gov.in/Schemes",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "last_verified": "2026-12-17",
+    "verification_notes": "Summary only. Check the current scheme portal for enrolment and full conditions."
+  },
+  {
+    "id": "SCH022",
+    "name": "National Pension Scheme for Traders and Self-Employed Persons",
+    "category": "Pensions",
+    "state": "All India",
+    "description": "Retirement pension for small traders.",
+    "eligibility": [
+      "Check business turnover and EPFO, ESIC and PM-SYM exclusions."
+    ],
+    "benefits": [
+      "Retirement pension for small traders"
+    ],
+    "education": null,
+    "employment_status": null,
+    "min_age": 18,
+    "max_age": 40,
+    "required_documents": [],
+    "application_process": [],
+    "official_url": "https://www.eshram.gov.in/Schemes",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "last_verified": "2026-12-17",
+    "verification_notes": "Summary only. Check the current scheme portal for enrolment and full conditions."
+  },
+  {
+    "id": "SCH023",
+    "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+    "category": "Insurance",
+    "state": "All India",
+    "description": "Renewable life insurance.",
+    "eligibility": [
+      "Entry age shown. Confirm eligible account, consent for automatic premium deduction and renewal rules."
+    ],
+    "benefits": [
+      "Renewable life insurance"
+    ],
+    "education": null,
+    "employment_status": null,
+    "min_age": 18,
+    "max_age": 50,
+    "required_documents": [],
+    "application_process": [],
+    "official_url": "https://www.eshram.gov.in/Schemes",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "last_verified": "2026-12-17",
+    "verification_notes": "Summary only. Check the current scheme portal for enrolment and full conditions."
+  },
+  {
+    "id": "SCH024",
+    "name": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+    "category": "Insurance",
+    "state": "All India",
+    "description": "Accidental death and disability insurance.",
+    "eligibility": [
+      "Check account eligibility, enrolment and premium debit consent."
+    ],
+    "benefits": [
+      "Accidental death and disability insurance"
+    ],
+    "education": null,
+    "employment_status": null,
+    "min_age": 18,
+    "max_age": 70,
+    "required_documents": [],
+    "application_process": [],
+    "official_url": "https://www.eshram.gov.in/Schemes",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "last_verified": "2026-12-17",
+    "verification_notes": "Summary only. Check the current scheme portal for enrolment and full conditions."
+  },
+  {
+    "id": "SCH025",
+    "name": "Pradhan Mantri Awaas Yojana – Gramin (PMAY-G)",
+    "category": "Housing",
+    "state": "All India",
+    "description": "Assistance for rural housing.",
+    "eligibility": [
+      "Confirm housing condition, rural household selection and exclusions with the local authority."
+    ],
+    "benefits": [
+      "Assistance for rural housing"
+    ],
+    "education": null,
+    "employment_status": null,
+    "min_age": null,
+    "max_age": null,
+    "required_documents": [],
+    "application_process": [],
+    "official_url": "https://www.eshram.gov.in/Schemes",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "last_verified": "2026-12-17",
+    "verification_notes": "Summary only. Check the current scheme portal for enrolment and full conditions."
+  },
+  {
+    "id": "SCH026",
+    "name": "National Social Assistance Programme (NSAP)",
+    "category": "Social assistance",
+    "state": "All India",
+    "description": "Social support including old age pensions.",
+    "eligibility": [
+      "Low-resource households should check the age, means and category rules of each component."
+    ],
+    "benefits": [
+      "Social support including old age pensions"
+    ],
+    "education": null,
+    "employment_status": null,
+    "min_age": null,
+    "max_age": null,
+    "required_documents": [],
+    "application_process": [],
+    "official_url": "https://www.eshram.gov.in/Schemes",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "last_verified": "2026-12-17",
+    "verification_notes": "Summary only. Check the current scheme portal for enrolment and full conditions."
+  },
+  {
+    "id": "SCH027",
+    "name": "Ayushman Bharat – PM Jan Arogya Yojana (PM-JAY)",
+    "category": "Healthcare",
+    "state": "All India",
+    "description": "Hospital care coverage for qualifying families.",
+    "eligibility": [
+      "Check beneficiary inclusion and applicable state rules before seeking covered care."
+    ],
+    "benefits": [
+      "Hospital care coverage for qualifying families"
+    ],
+    "education": null,
+    "employment_status": null,
+    "min_age": null,
+    "max_age": null,
+    "required_documents": [],
+    "application_process": [],
+    "official_url": "https://www.eshram.gov.in/Schemes",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "last_verified": "2026-12-17",
+    "verification_notes": "Summary only. Check the current scheme portal for enrolment and full conditions."
+  },
+  {
+    "id": "SCH028",
+    "name": "PM Kisan Maan-Dhan Yojana",
+    "category": "Pensions",
+    "state": "All India",
+    "description": "Contributory pension for small and marginal farmers.",
+    "eligibility": [
+      "Check land records for the two-hectare limit and applicable exclusions."
+    ],
+    "benefits": [
+      "Contributory pension for small and marginal farmers"
+    ],
+    "education": null,
+    "employment_status": null,
+    "min_age": 18,
+    "max_age": 40,
+    "required_documents": [],
+    "application_process": [],
+    "official_url": "https://www.eshram.gov.in/Schemes",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "last_verified": "2026-12-17",
+    "verification_notes": "Summary only. Check the current scheme portal for enrolment and full conditions."
+  },
+  {
+    "id": "SCH029",
+    "name": "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+    "category": "Banking",
+    "state": "All India",
+    "description": "Access to basic savings accounts and banking services.",
+    "eligibility": [
+      "Confirm account opening and identification rules with a participating bank."
+    ],
+    "benefits": [
+      "Access to basic savings accounts and banking services"
+    ],
+    "education": null,
+    "employment_status": null,
+    "min_age": null,
+    "max_age": null,
+    "required_documents": [],
+    "application_process": [],
+    "official_url": "https://www.pmjdy.gov.in/scheme",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "last_verified": "2026-12-17",
+    "verification_notes": "Summary only. Check the current scheme portal for enrolment and full conditions."
+  },
+  {
+    "id": "SCH030",
+    "name": "PM Kisan Samman Nidhi (PM-KISAN)",
+    "category": "Agriculture",
+    "state": "All India",
+    "description": "Income support for eligible farming families.",
+    "eligibility": [
+      "Confirm land ownership records, family definition and exclusions under current guidelines."
+    ],
+    "benefits": [
+      "Income support for eligible farming families"
+    ],
+    "education": null,
+    "employment_status": null,
+    "min_age": null,
+    "max_age": null,
+    "required_documents": [],
+    "application_process": [],
+    "official_url": "https://www.pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines%28English%29.pdf#page=2",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "last_verified": "2026-12-17",
+    "verification_notes": "Summary only. Check the current scheme portal for enrolment and full conditions."
+  },
+  {
+    "id": "SCH031",
+    "name": "ICAR Junior Research Fellowship",
+    "category": "Scholarships",
+    "description": "Agricultural research funding for junior fellows.",
+    "benefits": [
+      "Agricultural research funding for junior fellows"
+    ],
+    "eligibility": [
+      "Confirm research stream and award route in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "AgEdn - ICAR Junior Research Fellowship",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for ICAR Junior Research Fellowship. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH032",
+    "name": "ICAR Senior Research Fellowship",
+    "category": "Scholarships",
+    "description": "Support for advanced agricultural research.",
+    "benefits": [
+      "Support for advanced agricultural research"
+    ],
+    "eligibility": [
+      "Confirm doctoral enrolment and selection requirements in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "AgEdn - ICAR Senior Research Fellowship",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for ICAR Senior Research Fellowship. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH033",
+    "name": "ICAR Merit Cum Means Scholarship",
+    "category": "Scholarships",
+    "description": "Financial support for agricultural education.",
+    "benefits": [
+      "Financial support for agricultural education"
+    ],
+    "eligibility": [
+      "Confirm merit and household income criteria in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "AgEdn - Merit Cum Means scholarship",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for ICAR Merit Cum Means Scholarship. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH034",
+    "name": "Netaji Subhas ICAR International Fellowship",
+    "category": "Scholarships",
+    "description": "International agricultural research training.",
+    "benefits": [
+      "International agricultural research training"
+    ],
+    "eligibility": [
+      "Confirm host university and research programme in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "AgEdn - Netaji Subhas ICAR International Fellowship",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Netaji Subhas ICAR International Fellowship. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH035",
+    "name": "IVRI Institute Scholarship",
+    "category": "Scholarships",
+    "description": "Veterinary research support for MVSc and PhD study.",
+    "benefits": [
+      "Veterinary research support for MVSc and PhD study"
+    ],
+    "eligibility": [
+      "Confirm IVRI admission and award terms in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "AS_IVRI_Institute Scholarship for M.V.Sc. and Ph.D.",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for IVRI Institute Scholarship. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH036",
+    "name": "NDRI Institute Scholarship",
+    "category": "Scholarships",
+    "description": "MSc and doctoral funding in dairy research.",
+    "benefits": [
+      "MSc and doctoral funding in dairy research"
+    ],
+    "eligibility": [
+      "Confirm NDRI course and enrolment in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "AS_NDRI_Institute Scholarship for M.Sc. and Ph.D.",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for NDRI Institute Scholarship. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH037",
+    "name": "IARI Scholarship",
+    "category": "Scholarships",
+    "description": "Study support at the Indian Agricultural Research Institute.",
+    "benefits": [
+      "Study support at the Indian Agricultural Research Institute"
+    ],
+    "eligibility": [
+      "Confirm IARI admission and selection in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "CS- IARI Scholarship",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for IARI Scholarship. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH038",
+    "name": "CIFE Institutional Fellowship",
+    "category": "Scholarships",
+    "description": "Fisheries education and research funding.",
+    "benefits": [
+      "Fisheries education and research funding"
+    ],
+    "eligibility": [
+      "Confirm CIFE course and award conditions in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "FS - CIFE - Institutional Fellowship",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for CIFE Institutional Fellowship. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH039",
+    "name": "IASRI Scholarship",
+    "category": "Scholarships",
+    "description": "MSc and PhD funding for agricultural statistics research.",
+    "benefits": [
+      "MSc and PhD funding for agricultural statistics research"
+    ],
+    "eligibility": [
+      "Confirm IASRI programme and award rules in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "IASRI Scholarship for MSc and PhD",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for IASRI Scholarship. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH040",
+    "name": "Agri-Clinics and Agri-Business Centres (ACABC)",
+    "category": "Agriculture",
+    "description": "Training and venture support for agricultural service businesses.",
+    "benefits": [
+      "Training and venture support for agricultural service businesses"
+    ],
+    "eligibility": [
+      "Confirm educational background and venture type in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Agri Clinics and Agri Business Centres ACABC",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Agri-Clinics and Agri-Business Centres (ACABC). Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH041",
+    "name": "Central Sector Scheme for Development of Makhana",
+    "category": "Agriculture",
+    "description": "Support for the fox nut value chain.",
+    "benefits": [
+      "Support for the fox nut value chain"
+    ],
+    "eligibility": [
+      "Confirm local coverage and producer group in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Central Sector Scheme for Development of Makhana",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Central Sector Scheme for Development of Makhana. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH042",
+    "name": "Mission for Aatmanirbharta in Pulses",
+    "category": "Agriculture",
+    "description": "Pulse production initiatives.",
+    "benefits": [
+      "Pulse production initiatives"
+    ],
+    "eligibility": [
+      "Confirm eligible crops and local implementation in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "MISSION FOR AATMANIRBHARTA IN PULSES",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Mission for Aatmanirbharta in Pulses. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH043",
+    "name": "Mission for Integrated Development of Horticulture (MIDH)",
+    "category": "Agriculture",
+    "description": "Horticulture development support.",
+    "benefits": [
+      "Horticulture development support"
+    ],
+    "eligibility": [
+      "Confirm crop and project component in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Mission for Integrated Development of Horticulture",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Mission for Integrated Development of Horticulture (MIDH). Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH044",
+    "name": "Organic Value Chain Development for North Eastern Region (MOVCDNER)",
+    "category": "Agriculture",
+    "description": "Organic production and marketing support.",
+    "benefits": [
+      "Organic production and marketing support"
+    ],
+    "eligibility": [
+      "Confirm participating state and producer group in the current official guidelines."
+    ],
+    "state": "North Eastern Region",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Mission Organic Value Chain Development for North East Region",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Organic Value Chain Development for North Eastern Region (MOVCDNER). Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH045",
+    "name": "Modified Interest Subvention Scheme",
+    "category": "Agriculture",
+    "description": "Interest support for qualifying agricultural credit.",
+    "benefits": [
+      "Interest support for qualifying agricultural credit"
+    ],
+    "eligibility": [
+      "Confirm loan type and repayment conditions with the lender in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "MODIFIED INTEREST SUBVENTION SCHEME",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Modified Interest Subvention Scheme. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH046",
+    "name": "National Food Security Mission",
+    "category": "Agriculture",
+    "description": "Crop productivity and farm improvement measures.",
+    "benefits": [
+      "Crop productivity and farm improvement measures"
+    ],
+    "eligibility": [
+      "Confirm participating district and crop in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "National Food Security Mission - NFSM",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for National Food Security Mission. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH047",
+    "name": "National Mission on Edible Oils – Oil Palm",
+    "category": "Agriculture",
+    "description": "Oil palm cultivation support.",
+    "benefits": [
+      "Oil palm cultivation support"
+    ],
+    "eligibility": [
+      "Confirm plantation location and land conditions in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "National Mission on Edible Oil-Oilpalm",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for National Mission on Edible Oils – Oil Palm. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH048",
+    "name": "National Mission on Natural Farming",
+    "category": "Agriculture",
+    "description": "Natural farming training and adoption support.",
+    "benefits": [
+      "Natural farming training and adoption support"
+    ],
+    "eligibility": [
+      "Confirm local cluster participation in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "National Mission on Natural Farming",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for National Mission on Natural Farming. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH049",
+    "name": "Rainfed Area Development (NMSA)",
+    "category": "Agriculture",
+    "description": "Integrated farming support in rain-dependent areas.",
+    "benefits": [
+      "Integrated farming support in rain-dependent areas"
+    ],
+    "eligibility": [
+      "Confirm watershed or project coverage in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "NMSA-Rainfed Area Development",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Rainfed Area Development (NMSA). Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH050",
+    "name": "Per Drop More Crop",
+    "category": "Agriculture",
+    "description": "Micro-irrigation assistance.",
+    "benefits": [
+      "Micro-irrigation assistance"
+    ],
+    "eligibility": [
+      "Confirm land and irrigation system rules in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Per Drop More Crop",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Per Drop More Crop. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH051",
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "category": "Agriculture",
+    "description": "Crop insurance against covered losses.",
+    "benefits": [
+      "Crop insurance against covered losses"
+    ],
+    "eligibility": [
+      "Confirm notified area, crop and seasonal deadline in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Pradhan Mantri Fasal Bima Yojna",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Pradhan Mantri Fasal Bima Yojana (PMFBY). Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH052",
+    "name": "RKVY-RAFTAAR",
+    "category": "Agriculture",
+    "description": "Agricultural enterprise and innovation support.",
+    "benefits": [
+      "Agricultural enterprise and innovation support"
+    ],
+    "eligibility": [
+      "Confirm incubator or state programme route in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "RKVY (RAFTAAR)",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for RKVY-RAFTAAR. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH053",
+    "name": "Sub-Mission on Agricultural Mechanization",
+    "category": "Agriculture",
+    "description": "Assistance with agricultural machinery.",
+    "benefits": [
+      "Assistance with agricultural machinery"
+    ],
+    "eligibility": [
+      "Confirm equipment and applicant category in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Sub Mission on Agriculture Mechanization-Central Sector",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Sub-Mission on Agricultural Mechanization. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH054",
+    "name": "Sub-Mission on Seeds and Planting Material",
+    "category": "Agriculture",
+    "description": "Seed production and distribution support.",
+    "benefits": [
+      "Seed production and distribution support"
+    ],
+    "eligibility": [
+      "Confirm seed type and participating agency in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Sub-Mission on Seeds and Planting Material",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Sub-Mission on Seeds and Planting Material. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH055",
+    "name": "ADIP – Assistive Devices",
+    "category": "Disability support",
+    "description": "Access to aids and appliances.",
+    "benefits": [
+      "Access to aids and appliances"
+    ],
+    "eligibility": [
+      "Confirm disability certification, device and income criteria in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Assistance to Disabled Persons for Purchase, Fitting of Aids, Appliances",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for ADIP – Assistive Devices. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH056",
+    "name": "National Fellowship for Students with Disabilities",
+    "category": "Disability support",
+    "description": "Research fellowship support.",
+    "benefits": [
+      "Research fellowship support"
+    ],
+    "eligibility": [
+      "Confirm research enrolment and certification in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "National Fellowship for Students with Disabilities",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for National Fellowship for Students with Disabilities. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH057",
+    "name": "National Overseas Scholarship for Students with Disabilities",
+    "category": "Disability support",
+    "description": "Funding for overseas studies.",
+    "benefits": [
+      "Funding for overseas studies"
+    ],
+    "eligibility": [
+      "Confirm foreign admission and disability documentation in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "National Overseas Scholarship for students with disabilities",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for National Overseas Scholarship for Students with Disabilities. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH058",
+    "name": "Post-Matric Scholarship for Students with Disabilities",
+    "category": "Disability support",
+    "description": "Educational assistance beyond matriculation.",
+    "benefits": [
+      "Educational assistance beyond matriculation"
+    ],
+    "eligibility": [
+      "Confirm study level and disability certification in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Post-matric Scholarship for Persons with Disabilities",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Post-Matric Scholarship for Students with Disabilities. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH059",
+    "name": "Pre-Matric Scholarship for Students with Disabilities",
+    "category": "Disability support",
+    "description": "School scholarship support.",
+    "benefits": [
+      "School scholarship support"
+    ],
+    "eligibility": [
+      "Confirm school class and disability certification in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Pre-matric scholarship for Persons with disabilities",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Pre-Matric Scholarship for Students with Disabilities. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH060",
+    "name": "Top Class Education for Students with Disabilities",
+    "category": "Disability support",
+    "description": "Higher education assistance.",
+    "benefits": [
+      "Higher education assistance"
+    ],
+    "eligibility": [
+      "Confirm institution list and disability criteria in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Scholarship for Top Class Education for students with disabilities",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Top Class Education for Students with Disabilities. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH061",
+    "name": "Atal Pension Yojana",
+    "category": "Pensions",
+    "description": "Contributory retirement income programme.",
+    "benefits": [
+      "Contributory retirement income programme"
+    ],
+    "eligibility": [
+      "Confirm entry age, tax status and bank account rules in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Atal Pension Yojana",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Atal Pension Yojana. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH062",
+    "name": "Pradhan Mantri Matsya Sampada Yojana",
+    "category": "Fisheries",
+    "description": "Fisheries and aquaculture development assistance.",
+    "benefits": [
+      "Fisheries and aquaculture development assistance"
+    ],
+    "eligibility": [
+      "Confirm project component and applicant type in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Pradhan Mantri Matsya Sampada Yojana",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Pradhan Mantri Matsya Sampada Yojana. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH063",
+    "name": "ASHA Incentives",
+    "category": "Healthcare",
+    "description": "Activity payments to community health workers.",
+    "benefits": [
+      "Activity payments to community health workers"
+    ],
+    "eligibility": [
+      "Confirm ASHA appointment and eligible activities in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "ASHA incentives",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for ASHA Incentives. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH064",
+    "name": "Family Planning Compensation Scheme",
+    "category": "Healthcare",
+    "description": "Compensation linked to qualifying family planning services.",
+    "benefits": [
+      "Compensation linked to qualifying family planning services"
+    ],
+    "eligibility": [
+      "Confirm service category and facility in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Family Planning Compensation schemes",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Family Planning Compensation Scheme. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH065",
+    "name": "Janani Shishu Suraksha Karyakram",
+    "category": "Healthcare",
+    "description": "Maternal and newborn care entitlements.",
+    "benefits": [
+      "Maternal and newborn care entitlements"
+    ],
+    "eligibility": [
+      "Confirm public facility and eligible services in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Janani Shishu Suraksha Karyakram",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Janani Shishu Suraksha Karyakram. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH066",
+    "name": "Janani Suraksha Yojana",
+    "category": "Healthcare",
+    "description": "Support for institutional childbirth.",
+    "benefits": [
+      "Support for institutional childbirth"
+    ],
+    "eligibility": [
+      "Confirm state and household criteria in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Janani suraksha yojana",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Janani Suraksha Yojana. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH067",
+    "name": "Ni-kshay Poshan Yojana",
+    "category": "Healthcare",
+    "description": "Nutrition support during tuberculosis treatment.",
+    "benefits": [
+      "Nutrition support during tuberculosis treatment"
+    ],
+    "eligibility": [
+      "Confirm notification and treatment registration in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "NIKSHAY - TB patient incentive for nutritional support",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Ni-kshay Poshan Yojana. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH068",
+    "name": "Ishan Uday – North Eastern Region",
+    "category": "Scholarships",
+    "description": "Higher education scholarship.",
+    "benefits": [
+      "Higher education scholarship"
+    ],
+    "eligibility": [
+      "Confirm domicile, course and family income in the current official guidelines."
+    ],
+    "state": "North Eastern Region",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Ishan Uday Special Scholarship Scheme for North Eastern Region",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Ishan Uday – North Eastern Region. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH069",
+    "name": "National Scholarship for Postgraduate Studies",
+    "category": "Scholarships",
+    "description": "Postgraduate study funding.",
+    "benefits": [
+      "Postgraduate study funding"
+    ],
+    "eligibility": [
+      "Confirm admission year and course mode in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "National Scholarship for Post-Graduate Studies",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for National Scholarship for Postgraduate Studies. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH070",
+    "name": "Indira Gandhi PG Scholarship for Single Girl Child",
+    "category": "Scholarships",
+    "description": "Postgraduate support for single girl children.",
+    "benefits": [
+      "Postgraduate support for single girl children"
+    ],
+    "eligibility": [
+      "Confirm family criteria and degree programme in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "P.G. Indira Gandhi Scholarship For Single Girl Child",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Indira Gandhi PG Scholarship for Single Girl Child. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH071",
+    "name": "PG Scholarship for University Rank Holders",
+    "category": "Scholarships",
+    "description": "Support for university merit awardees.",
+    "benefits": [
+      "Support for university merit awardees"
+    ],
+    "eligibility": [
+      "Confirm undergraduate rank and postgraduate admission in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "P.G. Scholarship for University Rank Holders",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for PG Scholarship for University Rank Holders. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH072",
+    "name": "Postdoctoral Fellowship for Women",
+    "category": "Scholarships",
+    "description": "Research support for women after a doctorate.",
+    "benefits": [
+      "Research support for women after a doctorate"
+    ],
+    "eligibility": [
+      "Confirm doctoral award and host institution in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Post Doctoral Fellowship for Women",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Postdoctoral Fellowship for Women. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH073",
+    "name": "Postdoctoral Fellowship for SC/ST Researchers",
+    "category": "Scholarships",
+    "description": "Postdoctoral research funding.",
+    "benefits": [
+      "Postdoctoral research funding"
+    ],
+    "eligibility": [
+      "Confirm category certificate and doctorate in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Post-Doctoral Fellowship for SC/ST Candidates",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Postdoctoral Fellowship for SC/ST Researchers. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH074",
+    "name": "Savitribai Jyotirao Phule Fellowship for Single Girl Child",
+    "category": "Scholarships",
+    "description": "Research fellowship for single girl children.",
+    "benefits": [
+      "Research fellowship for single girl children"
+    ],
+    "eligibility": [
+      "Confirm doctoral registration and family documentation in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Savitribai Jyotirao Phule Fellowship for Single Girl Child",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Savitribai Jyotirao Phule Fellowship for Single Girl Child. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH075",
+    "name": "Pradhan Mantri Bhartiya Janaushadhi Pariyojana",
+    "category": "Healthcare",
+    "description": "Access to lower-cost generic medicines.",
+    "benefits": [
+      "Access to lower-cost generic medicines"
+    ],
+    "eligibility": [
+      "Confirm participating outlet and availability in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Pardhan Mantri Bhartiya Jan Aushadhi Pariyojana (PMBJP)",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Pradhan Mantri Bhartiya Janaushadhi Pariyojana. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH076",
+    "name": "NIPER Student Scholarship",
+    "category": "Scholarships",
+    "description": "Pharmaceutical education support.",
+    "benefits": [
+      "Pharmaceutical education support"
+    ],
+    "eligibility": [
+      "Confirm NIPER programme and funding terms in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Scholarship to NIPER Students",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for NIPER Student Scholarship. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH077",
+    "name": "DAY-NRLM",
+    "category": "Skills & Employment",
+    "description": "Rural livelihood support through self-help groups.",
+    "benefits": [
+      "Rural livelihood support through self-help groups"
+    ],
+    "eligibility": [
+      "Confirm household identification and group membership in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "DAY-NRLM",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for DAY-NRLM. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH078",
+    "name": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana",
+    "category": "Skills & Employment",
+    "description": "Job-linked skills training for rural youth.",
+    "benefits": [
+      "Job-linked skills training for rural youth"
+    ],
+    "eligibility": [
+      "Confirm rural household criteria, age and course availability in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Deen Dayal Upadhyay Grameen Kaushalya Yojna",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Deen Dayal Upadhyaya Grameen Kaushalya Yojana. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH079",
+    "name": "National Means-cum-Merit Scholarship",
+    "category": "School education",
+    "description": "Financial help to continue school education.",
+    "benefits": [
+      "Financial help to continue school education"
+    ],
+    "eligibility": [
+      "Confirm state selection test, family income and school type in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "National Means-cum-Merit Scholarship Scheme",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for National Means-cum-Merit Scholarship. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH080",
+    "name": "PM POSHAN",
+    "category": "School education",
+    "description": "School meal provision.",
+    "benefits": [
+      "School meal provision"
+    ],
+    "eligibility": [
+      "Confirm participating school and class in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Pradhan Mantri Poshan Shakti Nirman (PM-POSHAN)",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for PM POSHAN. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH081",
+    "name": "PM SHRI Schools",
+    "category": "School education",
+    "description": "School improvement and enhanced learning facilities.",
+    "benefits": [
+      "School improvement and enhanced learning facilities"
+    ],
+    "eligibility": [
+      "Confirm participating school and admission rules in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Prime Minister School for Rising India",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for PM SHRI Schools. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH082",
+    "name": "DISHA Programme for Women in Science",
+    "category": "Science & innovation",
+    "description": "Support for women pursuing science careers.",
+    "benefits": [
+      "Support for women pursuing science careers"
+    ],
+    "eligibility": [
+      "Confirm research route and career stage in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Disha Programme for women in science",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for DISHA Programme for Women in Science. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH083",
+    "name": "INSPIRE Faculty Fellowship",
+    "category": "Science & innovation",
+    "description": "Early-career research award.",
+    "benefits": [
+      "Early-career research award"
+    ],
+    "eligibility": [
+      "Confirm doctorate and host institution criteria in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Vigyan Dhara - INSPIRE Faculty Award",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for INSPIRE Faculty Fellowship. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH084",
+    "name": "INSPIRE Fellowship",
+    "category": "Science & innovation",
+    "description": "Doctoral research support.",
+    "benefits": [
+      "Doctoral research support"
+    ],
+    "eligibility": [
+      "Confirm academic record and doctoral admission in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Vigyan Dhara - INSPIRE Fellowship",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for INSPIRE Fellowship. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH085",
+    "name": "INSPIRE Internship",
+    "category": "Science & innovation",
+    "description": "Science exposure for school students.",
+    "benefits": [
+      "Science exposure for school students"
+    ],
+    "eligibility": [
+      "Confirm class, academic merit and camp participation in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Vigyan Dhara - INSPIRE Internship",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for INSPIRE Internship. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH086",
+    "name": "INSPIRE Scholarship for Higher Education",
+    "category": "Science & innovation",
+    "description": "Undergraduate science support.",
+    "benefits": [
+      "Undergraduate science support"
+    ],
+    "eligibility": [
+      "Confirm subject and academic merit in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Vigyan Dhara - INSPIRE Scholarship",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for INSPIRE Scholarship for Higher Education. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH087",
+    "name": "INSPIRE MANAK",
+    "category": "Science & innovation",
+    "description": "School innovation and prototype support.",
+    "benefits": [
+      "School innovation and prototype support"
+    ],
+    "eligibility": [
+      "Confirm school nomination and class in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Vigyan Dhara- INSPIRE MANAK",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for INSPIRE MANAK. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH088",
+    "name": "PRISM Innovation Support",
+    "category": "Science & innovation",
+    "description": "Technology development for innovators and small enterprises.",
+    "benefits": [
+      "Technology development for innovators and small enterprises"
+    ],
+    "eligibility": [
+      "Confirm proposal stage and applicant type in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Promoting Innovations in Individuals Start-ups and MSMEs -PRISM",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for PRISM Innovation Support. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH089",
+    "name": "Atal Vayo Abhyuday Yojana",
+    "category": "Social welfare",
+    "description": "Older adult care and welfare services.",
+    "benefits": [
+      "Older adult care and welfare services"
+    ],
+    "eligibility": [
+      "Confirm local service availability and age in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Atal Vayo Abhyuday Yojana (AVYAY)",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Atal Vayo Abhyuday Yojana. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH090",
+    "name": "Free Coaching for SC, OBC and PM CARES Students",
+    "category": "Social welfare",
+    "description": "Competitive exam coaching support.",
+    "benefits": [
+      "Competitive exam coaching support"
+    ],
+    "eligibility": [
+      "Confirm target group, income and examination in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Free Coaching for SC, OBC and PM Care Students",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Free Coaching for SC, OBC and PM CARES Students. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH091",
+    "name": "NAMASTE Sanitation Worker Programme",
+    "category": "Social welfare",
+    "description": "Safety and livelihood support for sanitation workers.",
+    "benefits": [
+      "Safety and livelihood support for sanitation workers"
+    ],
+    "eligibility": [
+      "Confirm occupation and municipal identification in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "NAMASTE",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for NAMASTE Sanitation Worker Programme. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH092",
+    "name": "National Fellowship for Scheduled Caste Students",
+    "category": "Scholarships",
+    "description": "Research fellowship support.",
+    "benefits": [
+      "Research fellowship support"
+    ],
+    "eligibility": [
+      "Confirm SC certification and research programme in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "National Fellowship for Scheduled Caste Students (NFSC)",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for National Fellowship for Scheduled Caste Students. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH093",
+    "name": "National Overseas Scholarship – Social Justice",
+    "category": "Scholarships",
+    "description": "International higher education assistance.",
+    "benefits": [
+      "International higher education assistance"
+    ],
+    "eligibility": [
+      "Confirm eligible social category and admission in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "National Overseas Scholarship (NOS)",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for National Overseas Scholarship – Social Justice. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH094",
+    "name": "PM YASASVI Post-Matric Scholarship",
+    "category": "Scholarships",
+    "description": "Education support for OBC, EBC and DNT learners.",
+    "benefits": [
+      "Education support for OBC, EBC and DNT learners"
+    ],
+    "eligibility": [
+      "Confirm category, income and educational stage in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "PM YASASVI - Post-Matric Scholarship to OBC, EBC and DNT",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for PM YASASVI Post-Matric Scholarship. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH095",
+    "name": "Post-Matric Scholarship for Scheduled Caste Students",
+    "category": "Scholarships",
+    "description": "Study assistance beyond class 10.",
+    "benefits": [
+      "Study assistance beyond class 10"
+    ],
+    "eligibility": [
+      "Confirm SC documentation and state application route in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Post-Matric Scholarships for Scheduled Caste Students",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Post-Matric Scholarship for Scheduled Caste Students. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH096",
+    "name": "SEED – Economic Empowerment of DNTs",
+    "category": "Social welfare",
+    "description": "Livelihood and education assistance for denotified communities.",
+    "benefits": [
+      "Livelihood and education assistance for denotified communities"
+    ],
+    "eligibility": [
+      "Confirm community documentation and component rules in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Scheme for Economic Empowerment of DNTs",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for SEED – Economic Empowerment of DNTs. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH097",
+    "name": "SHRESHTA Residential Education",
+    "category": "Scholarships",
+    "description": "Residential school education for eligible SC students.",
+    "benefits": [
+      "Residential school education for eligible SC students"
+    ],
+    "eligibility": [
+      "Confirm entry class and selection process in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Scheme for Residential Education for Students in High Schools in Targeted Areas (SHRESHTA)",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for SHRESHTA Residential Education. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH098",
+    "name": "SHREYAS National Fellowship for OBC Students",
+    "category": "Scholarships",
+    "description": "Higher research funding.",
+    "benefits": [
+      "Higher research funding"
+    ],
+    "eligibility": [
+      "Confirm category and doctoral programme in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "SHREYAS (OBC) - National Fellowship for OBC Students",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for SHREYAS National Fellowship for OBC Students. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH099",
+    "name": "Khelo India",
+    "category": "Sports",
+    "description": "Sport development and athlete support.",
+    "benefits": [
+      "Sport development and athlete support"
+    ],
+    "eligibility": [
+      "Confirm discipline and talent selection pathway in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "Khelo India",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for Khelo India. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  },
+  {
+    "id": "SCH100",
+    "name": "National Welfare Fund for Sportspersons",
+    "category": "Sports",
+    "description": "Welfare assistance for sportspeople.",
+    "benefits": [
+      "Welfare assistance for sportspeople"
+    ],
+    "eligibility": [
+      "Confirm sporting record and assistance conditions in the current official guidelines."
+    ],
+    "state": "All India",
+    "min_age": null,
+    "max_age": null,
+    "education": null,
+    "employment_status": null,
+    "required_documents": [],
+    "application_process": [],
+    "application_status": "unconfirmed",
+    "status": "partially_verified",
+    "eligibility_check": "manual_review_required",
+    "official_url": "https://dbtbharat.gov.in/central-scheme/list",
+    "source_entry": "National welfare fund for sportspersons",
+    "last_verified": "2026-12-17",
+    "verification_notes": "DBT directory listing only. Search the official directory for National Welfare Fund for Sportspersons. Intake, local coverage, benefits and detailed eligibility need confirmation."
+  }
+]

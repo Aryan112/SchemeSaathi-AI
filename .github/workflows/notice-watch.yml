@@ -1,0 +1,26 @@
+name: SchemeSaathi notice watch
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python update_watch/watch.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: notice-review
+          path: review/
+          retention-days: 7
+          if-no-files-found: error

@@ -1,0 +1,191 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>SchemeSaathi · Opportunity finder</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142f33;background:#f7f8f5;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}header{background:white;border-bottom:1px solid #dce4de}nav,main{max-width:1210px;margin:auto;padding:0 4%}nav,.line,.actions,form.search{display:flex;align-items:center;gap:10px;flex-wrap:wrap}nav{min-height:82px}button,input,select,textarea,a{font:inherit}button,a{cursor:pointer;text-decoration:none;color:inherit;font-weight:600;border:none;background:none;padding:11px 15px;border-radius:10px;font-size:14px}button:hover,a:hover,.active{background:#e1f1e9;color:#086357}.brand{font-size:21px;letter-spacing:-1px;margin-right:auto;padding-left:0}.brand i{display:inline-block;background:#086457;color:#d4f582;border-radius:50% 50% 50% 0;width:35px;line-height:35px;margin-right:9px;font-style:normal}.primary{background:#07594e;color:white}.primary:hover{background:#0a7665;color:white}main{margin:30px auto 80px}.hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(105deg,#073d39 38%,#1b7169);color:white;border-radius:24px;padding:46px 5%}.sun{position:absolute;width:182px;height:182px;background:linear-gradient(#ffe8ac,#ffb16d);border-radius:50%;right:11%;top:16%;z-index:-3;box-shadow:0 0 0 25px #fff1,0 0 0 54px #fff1}.hill{position:absolute;bottom:-42%;right:-12%;width:58%;height:92%;border-radius:48%;background:#83b3a0;transform:rotate(-22deg);z-index:-2}.hill.b{background:#358274;right:6%;bottom:-60%;transform:rotate(27deg)}.hill.c{background:#10534b;bottom:-63%;right:-13%;transform:rotate(-19deg)}h1,h2,h3{letter-spacing:-.045em;line-height:1.14;margin:10px 0 18px}h1{font-size:clamp(36px,4.2vw,60px);font-weight:650}h1 em{color:#d4ed95;font-family:Georgia;font-weight:400}h2{font-size:30px}h3{font-size:21px}small,.muted,footer{font-size:14px;color:#536868}.hero small{color:#ceebe1}.search{background:white;max-width:620px;padding:7px;border-radius:14px;margin:24px 0 14px}.search input{flex:1;min-width:120px;width:0;border:none}.line{justify-content:space-between;margin:28px 0 14px}.line h2{margin:0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:17px}article,.panel,dialog{padding:24px;background:white;border:1px solid #dce5df;border-radius:18px}article{display:flex;flex-direction:column;gap:14px;min-width:0}article h3{margin:0}article .actions{margin-top:auto;justify-content:space-between}article:hover{border-color:#7da99b}.tag{font-size:12px;color:#146152;background:#e6f4ec;border-radius:7px;padding:5px 10px;font-weight:650}.job{background:#efedfc;color:#594993}.save{font-size:20px;padding:3px 9px}.end{margin-left:auto}input,select,textarea{border:1px solid #cad8d1;background:white;color:#142f33;padding:12px;border-radius:10px;max-width:100%}label{display:grid;gap:5px;font-weight:600;font-size:14px;margin-bottom:15px}dialog{width:min(575px,94%);color:inherit;max-height:88vh;overflow:auto}dialog::backdrop{background:#041e2399;backdrop-filter:blur(4px)}.close{float:right;font-size:20px}.panel{max-width:780px;margin:25px auto}.auth{max-width:450px;margin:7vh auto}.auth button{width:100%}.auth .primary{margin-bottom:10px}pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}footer{margin-top:40px;border-top:1px solid #dae5df;padding-top:20px}#error{color:#a2331d;background:#fff3e6;padding:14px;position:sticky;top:0;z-index:2}#error:empty{display:none}summary{cursor:pointer;font-weight:600}section{margin-top:20px}button:disabled{opacity:.6} @media(max-width:850px){nav{gap:2px;padding-block:10px}.brand{width:100%;text-align:left}nav button{padding:8px;font-size:13px}.sun{opacity:.28;right:-60px}.hill{opacity:.5}.hero{padding:28px 20px}.grid{grid-template-columns:1fr}main{margin-top:16px}.search button{padding:11px}.line{gap:12px}}
+nav,main{max-width:none;padding-inline:clamp(16px,3.3vw,78px)}main{margin-top:22px}nav [data-act="AI Assistant"],[data-act^="ask:"]{background:#edeafe;color:#5239a3}nav [data-act="AI Assistant"]:before,[data-act^="ask:"]:before{content:'✦ ';color:#7653dc}
+.stage{display:grid;grid-template-columns: .9fr 1.1fr;gap:5%;align-items:center;position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 87% 120%,#5850a3,transparent 58%),linear-gradient(114deg,#043f3b,#10223b 75%);color:white;border-radius:25px;padding:clamp(28px,3.5vw,74px)}
+.stage h1{font-size:clamp(38px,3.9vw,88px);margin:20px 0;line-height:1.04}.stage small{color:#c7e1dc}.stage .search{margin-bottom:10px}.stage>div{min-width:0}.stage .primary{background:#095d54}.stage [data-act=Matches]:hover{color:white;background:#fff2}
+#ai{background:linear-gradient(135deg,#ffffff19,#ffffff09);border:1px solid #ffffff40;padding:clamp(18px,2vw,38px);border-radius:22px;box-shadow:0 22px 44px #07142640;min-width:0;backdrop-filter:blur(18px)}
+.orb{width:48px;height:48px;border-radius:50%;background:radial-gradient(circle at 33% 25%,#fff,#83f3df 18%,#8c83ff 52%,#5c3cd9 69%,#dacfff 87%);box-shadow:0 0 27px #9683ff88;display:grid;place-items:center;font-size:25px;flex:none}
+#ai h2{margin:0;font-size:clamp(23px,1.8vw,38px)}.composer{background:white;color:#23394a;padding:14px;border-radius:16px;margin:18px 0 10px;transition:.2s}.composer:focus-within,.composer:hover{box-shadow:0 0 0 3px #a398fd,0 0 22px #927fff60}
+#ai textarea{font:inherit;width:100%;resize:vertical;border:0;outline:0;padding:3px;min-height:66px}#ai .primary{background:#593cd1}#ai .primary:hover{background:#4026b2}#ai label{display:flex;align-items:center;margin:0;font-weight:500}#ai small{font-size:13px;color:#e4e4fc}.suggest{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}.suggest button{padding:7px 11px;font-size:13px;color:#fff;background:#ffffff0c;border:1px solid #ffffff44;border-radius:20px}.suggest button:is(:hover,:focus-visible){background:white;color:#42328f}#hint{margin:10px 0 0;font-size:14px;color:#f0ecff;min-height:3.1em}.stage.solo{grid-template-columns: .72fr 1.28fr}.solo h1 em{color:#c8baff}#results pre{max-width:100%;font-size:17px;line-height:1.8;border-left:4px solid #6954cf}
+@media(min-width:1050px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.grid:has(label){grid-template-columns:1fr 1fr}}
+@media(max-width:940px){.stage,.stage.solo{grid-template-columns:1fr;gap:22px;padding:20px}.stage h1{font-size:38px}.stage .search{margin-top:15px}.stage.solo h1{font-size:30px}.stage.solo br{display:none}.stage.solo em:before{content:' '}}
+@media(max-width:520px){.stage{padding:16px}#ai{padding:13px}.composer{padding:10px}.composer .actions{gap:5px}#ai label{font-size:12px}.composer button{padding:9px}.stage h1{font-size:32px}.line h2{font-size:23px}}
+#account-status:not(:empty){padding:8px 3.3%;color:#095d54;font-size:14px;background:#eaf5ee;border-bottom:1px solid #cee5d7}button:disabled{cursor:wait;opacity:.55}
+</style>
+<header><nav></nav></header><div id=error role=alert></div><div id=account-status role=status aria-live=polite></div><main></main><dialog></dialog>
+<script>
+const $=s=>document.querySelector(s),main=$('main'),modal=$('dialog'),esc=x=>String(x??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),fmt=x=>esc(Array.isArray(x)?x.join(' · '):x),btn=(t,a,c='')=>'<button class="'+c+'" data-act="'+esc(a)+'">'+esc(t)+'</button>';
+let db,page='Home',pending='',lookup={},view=[],accountBusy=false,accountLoading=true,statusTimer,filterTimer,searchDocuments={};
+const normalize=s=>String(s).toLowerCase().replace(/\bcse\b/g,'computer science').replaceAll('b.tech','btech');
+async function api(path,data={},quiet=false){
+ if(!quiet)$('#error').textContent='';
+ let res=await fetch('/'+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}),r;
+ try {r=await res.json()} catch {throw Error('Request unavailable. Please try again.')}
+ if(!res.ok&&!r.error)throw Error('Request unavailable. Please try again.');
+ if(r.error)throw Error(r.error);return r
+}
+function fail(e){$('#error').textContent=e.message}
+window.onunhandledrejection=e=>fail(e.reason)
+function syncAccountControls(){
+ document.querySelectorAll('[data-act^="save:"],[data-act="logout"],#auth button.primary,form[id^="track"] button.primary').forEach(b=>{b.disabled=accountBusy||accountLoading;b.setAttribute('aria-busy',String(accountBusy||accountLoading))})
+}
+function updateSaveButtons(){
+ for(let b of document.querySelectorAll('[data-act^="save:"]')){
+ let id=b.dataset.act.split(':')[1],on=db.saved.includes(id);
+ b.textContent=on?'♥':'♡';b.setAttribute('aria-label',on?'Remove from saved':'Save opportunity')
+ }
+}
+async function accountAction(message,work,success=''){
+ if(accountBusy||accountLoading)return;
+ accountBusy=true;clearTimeout(statusTimer);$('#account-status').textContent=message;syncAccountControls();
+ try{await work();$('#account-status').textContent=success;statusTimer=setTimeout(()=>{$('#account-status').textContent=''},2500)}
+ catch(e){$('#account-status').textContent='';fail(e)}
+ finally{accountBusy=false;syncAccountControls()}
+}
+function assignAccount(account){
+ db.user=account.user;db.saved=account.saved;db.progress=account.progress
+}
+function drawNav(){
+ $('nav').innerHTML=btn('SchemeSaathi','Home','brand').replace('>SchemeSaathi','><i>✦</i>SchemeSaathi')+['Schemes','Vacancies','Matches','AI Assistant','Saved','Tracker'].map(t=>btn(t,t,t===page?'active':'')).join('')+btn(db.user?'Sign out':'Sign in',db.user?'logout':'Sign in','primary')
+}
+function refreshAccountView(){
+ if(['Saved','Tracker'].includes(page)){
+ const y=window.scrollY,q=$('#query')?.value||'';render(page,q);window.scrollTo(0,y)
+ }else{
+ drawNav();updateSaveButtons();const footer=$('footer');if(footer)footer.textContent='Independent project · Saved notices only. Confirm dates and eligibility with the issuing authority. '+(db.user||'');syncAccountControls()
+ }
+}
+function markSaved(id,on){
+ if(on&&!db.saved.includes(id))db.saved.push(id);
+ else if(!on){db.saved=db.saved.filter(x=>x!==id);delete db.progress[id]}
+}
+const options=arr=>arr.map(x=>'<option>'+esc(x)+'</option>').join('');
+const ideas=[
+ ['CSE jobs','I’m a computer science graduate. Which open jobs mention my degree?','tech graduate recruitment vacancy engineer career'],
+ ['Scholarships','Which scholarships could help a diploma student in Uttar Pradesh?','education college study fees student'],
+ ['Skill loans','Which documents do I need for the Skill Loan Scheme?','finance training loan documents'],
+ ['Deadlines','Which recruitment notices close soon? Show deadlines and official sources.','date closing apply last application'],
+ ['Apprenticeships','How do NATS and NAPS differ for a new graduate?','internship training apprentice']
+];
+function composer(q=''){
+return '<form id=ai><div class=actions><span class=orb>✦</span><h2>Ask Saathi AI</h2></div><div class=composer><textarea aria-label="Ask Saathi AI" name=question required maxlength=1000 rows=2 placeholder="I’m a CSE graduate. Which jobs should I explore?">'+esc(q)+'</textarea><div class=actions><label><input type=checkbox name=local checked> Local search</label><button class="primary end">Ask AI ↗</button></div></div><small id=privacy>AI answers require sign-in and use a limited daily quota. Gemini receives your question and selected public records. Omit private details.</small><div class=suggest></div><p id=hint aria-live=polite></p></form>'
+}
+function wire(){
+ const f=$('#ai'),box=f.elements.question,h=$('#hint'),chips=$('.suggest'),local=f.elements.local;
+ function suggest(){
+ let words=box.value.toLowerCase().split(/[^a-z0-9]+/).filter(w=>w.length>1&&!['the','what','how','my','for','can','to','am','in','is','are','do','which'].includes(w));
+ let rank=ideas.map((a,i)=>[i,words.filter(w=>a.join(' ').toLowerCase().includes(w)).length]).sort((a,b)=>b[1]-a[1]);
+ chips.innerHTML=rank.slice(0,3).map(([i])=>'<button type=button title="'+esc(ideas[i][1])+'">'+ideas[i][0]+' ↗</button>').join('');
+ const preview=i=>h.textContent='Try “'+ideas[i][1]+'”';
+ preview(rank[0][0]);
+ Array.from(chips.children).forEach((b,j)=>{let i=rank[j][0];b.onmouseenter=b.onfocus=()=>preview(i);b.onclick=()=>{box.value=ideas[i][1];box.focus();suggest()}})
+ }
+ box.oninput=suggest;local.onchange=()=>{f.querySelector('.primary').textContent=local.checked?'Search ↗':'Ask AI ↗';$('#privacy').textContent=local.checked?'Searches your catalog without sending a question to Gemini.':'AI answers require sign-in and use a limited daily quota. Gemini receives your question and selected public records. Omit private details.'};local.onchange();suggest()
+}
+function card(r){
+ let j=r.kind==='vacancy',saved=db.saved.includes(r.id);
+ return '<article><div class=actions style="margin-top:0"><span class="tag '+(j?'job':'')+'">'+(j?'Recruitment':'Scheme')+' · '+esc(r.stateLabel||'Check source').replaceAll('_',' ')+'</span>'+btn(saved?'♥':'♡','save:'+r.id,'save').replace('<button','<button aria-label="'+(saved?'Remove from saved':'Save opportunity')+'"')+'</div><h3>'+esc(r.title)+'</h3><div class=muted>'+fmt(j?r.organisation:r.category)+'</div>'+(j?'<small>'+esc(r.total_vacancies??'Unconfirmed')+' openings · '+esc(r.application_end?'Deadline '+r.application_end:'Check notice')+'</small>':'')+'<div class=actions>'+btn('View details →','detail:'+r.id)+btn('Ask AI','ask:'+r.id)+'</div></article>'
+}
+function grid(rows){return rows.length?'<div class=grid>'+rows.map(card).join('')+'</div>':'<p>No matching records. Try another search or clear the filters.</p>'}
+function show(id){
+ let r=lookup[id];modal.innerHTML=btn('×','close','close')+'<small>'+esc(id)+' · Source date '+esc(r.last_verified||'unknown')+'</small><h2>'+esc(r.title)+'</h2>'+['description','organisation','location','qualification','eligibility','benefits','required_documents','application_process','application_end','application_end_time_ist','notes','verification_notes'].filter(k=>r[k]?.length).map(k=>'<p><b>'+esc(k.replaceAll('_',' '))+'</b><br>'+fmt(r[k])+'</p>').join('')+'<div class=actions>'+['official_url','notification_url','application_url'].filter(k=>/^https?:\/\//.test(r[k])).map(k=>'<a class=primary target=_blank rel=noopener href="'+esc(r[k])+'">'+k.split('_')[0]+' ↗</a>').join('')+'</div>';modal.showModal()
+}
+function render(p='Home',q=''){
+ page=p;clearTimeout(filterTimer);$('#error').textContent='';window.scrollTo(0,0);
+ drawNav()
+ let html='',jobs=db.rows.filter(r=>r.kind==='vacancy'&&r.stateLabel==='open').sort((a,b)=>(a.application_end||'z').localeCompare(b.application_end||'z')),schemes=db.rows.filter(r=>r.kind==='scheme');
+ if(p==='Home'){
+ html='<div class=stage><div><small>'+schemes.length+' government schemes &nbsp; / &nbsp; '+jobs.length+' open recruitment notices</small><h1>Find opportunities<br><em>that fit your life.</em></h1><form class=search id=find><input aria-label="Search opportunities" name=q placeholder="Search jobs or schemes" required><button class=primary>Search →</button></form>'+btn('Find my matches →','Matches')+'</div>'+composer()+'</div><section id=results aria-live=polite></section><div class=line><h2>'+(jobs.length?'Closing soon':'Recruitment notices')+'</h2>'+btn('All vacancies →','Vacancies')+'</div>'+grid((jobs.length?jobs:db.rows.filter(r=>r.kind==='vacancy')).slice(0,3))+'<div class=line><h2>Explore schemes</h2>'+btn('All schemes →','Schemes')+'</div>'+grid(schemes.filter((r,i)=>[0,4,16].includes(i)))
+ }else if(p==='Tracker'){
+ let items=db.rows.filter(r=>db.saved.includes(r.id)).sort((a,b)=>(db.progress[a.id]?.[1]||a.application_end||'z').localeCompare(db.progress[b.id]?.[1]||b.application_end||'z'));
+ html='<h2>Application tracker</h2><p>Your tracker is linked to your account. Dates come from saved notices or your entries. Status changes are manual.</p>';
+ if(accountLoading)html+='<p>Loading your tracker…</p>';else if(!db.user)html+=btn('Sign in','Sign in','primary');
+ else if(!items.length)html+='Use the heart on a scheme or job to start tracking it.';
+ else html+='<div class=grid>'+items.map(r=>{
+ let [stage,date]=db.progress[r.id]||['Saved',''];
+ let stages=['Saved','Applied','Exam scheduled','Result awaited','Selected','Rejected'];
+ return '<article><span class=tag>'+esc(stage)+'</span><h3>'+esc(r.title)+'</h3><small>Application deadline · '+esc(r.application_end||'Check official notice')+'</small><form id="track'+r.id+'"><label>My status<select name=stage>'+stages.map(t=>'<option '+(stage===t?'selected':'')+'>'+t+'</option>').join('')+'</select></label><label>Exam date (optional)<input type=date name=exam value="'+esc(date)+'"></label><button class=primary>Save update</button></form>'+btn('View details','detail:'+r.id)+'</article>'
+ }).join('')+'</div>'
+ }else if(['Schemes','Vacancies','Search','Saved'].includes(p)){
+ view=db.rows.filter(r=>p==='Search'||(p==='Saved'?db.saved.includes(r.id):r.kind===(p==='Schemes'?'scheme':'vacancy')));
+ html='<h2>'+p+'</h2>'+(p==='Saved'&&accountLoading?'<p>Loading your shortlist…</p>':p==='Saved'&&!db.user?btn('Sign in to keep a shortlist','Sign in','primary'):p==='Saved'&&!view.length?'Save opportunities using the heart on any card.':'<div class=actions><input id=query aria-label="Keywords" placeholder="Search by keyword" value="'+esc(q)+'"><select id=cat aria-label="Category">'+options(['All categories',...new Set(view.map(r=>r.category))])+'</select><select id=status aria-label="Coverage or status">'+options(['All records',...new Set(view.map(r=>r.stateLabel))])+'</select></div><section id=results></section>')
+ }else if(p==='Sign in'||p==='Register'){
+ let reg=p==='Register';html='<form class="panel auth" id=auth><small>SchemeSaathi / Personal shortlist</small><h2>'+(reg?'Create an account':'Welcome back')+'</h2><p>Keep your saved schemes and vacancies with your account.</p><label>Email<input type=email name=email autocomplete=email required></label><label>Password<input type=password name=password minlength=12 maxlength=128 autocomplete="'+(reg?'new-password':'current-password')+'" required placeholder="At least 12 characters"></label><button class=primary>'+(reg?'Create account':'Sign in')+'</button>'+btn(reg?'Already registered? Sign in':'Create an account',reg?'Sign in':'Register')+'<small>Portfolio demo. Use a unique test password. No email verification or recovery.</small></form>'
+ }else if(p==='Matches'){
+ html='<form class=panel id=profile><h2>Find your matches</h2><p>Profile checks use saved data without calling Gemini. Confirm eligibility in each official notice.</p><div class=grid><label>Age<input type=number name=age required min=14 max=100></label><label>Education<select name=level>'+options(db.levels)+'</select></label><label>Field of study<input name=field placeholder="CSE"></label><label>Home state<input name=state placeholder="Uttar Pradesh"></label><label>Employment<select name=work>'+options(db.work)+'</select></label><label>Annual family income in ₹ (optional)<input type=number min=0 name=income></label></div><label>Goal<select name=goal>'+options(db.goals)+'</select></label><button class=primary>Show matches</button></form><section id=results></section>'
+ }else{
+ html='<div class="stage solo"><div><h1>What would you<br><em>like to know?</em></h1><small>Ask about qualifications, benefits and deadlines. Check the source records below each answer.</small></div>'+composer(q)+'</div><section id=results aria-live=polite></section>'
+ }
+ main.innerHTML=html+'<footer>Independent project · Saved notices only. Confirm dates and eligibility with the issuing authority. '+esc(db.user||'')+'</footer>';
+ if($('#ai'))wire();if($('#query')){$('#query').oninput=()=>{clearTimeout(filterTimer);filterTimer=setTimeout(filter,80)};for(let k of ['cat','status'])$('#'+k).oninput=()=>{clearTimeout(filterTimer);filter()};filter()}syncAccountControls()
+}
+function filter(){
+ if(!$('#query'))return;
+ let terms=normalize($('#query').value).split(/\s+/).filter(Boolean);
+ let rows=view.filter(r=>(!$('#cat').selectedIndex||r.category===$('#cat').value)&&(!$('#status').selectedIndex||r.stateLabel===$('#status').value)&&terms.every(t=>searchDocuments[r.id].includes(t)));
+ $('#results').innerHTML='<p>'+rows.length+' results</p>'+grid(rows);syncAccountControls()
+}
+async function boot(p){
+ // Render public data immediately; a remote account lookup never blocks browsing.
+ db=await api('catalog',{public:true});
+ lookup=Object.fromEntries(db.rows.map(r=>[r.id,r]));
+ searchDocuments=Object.fromEntries(db.rows.map(r=>[r.id,normalize(JSON.stringify(Object.values(r)))]));
+ render(p);
+ $('#account-status').textContent='Connecting to account…';
+ let problem=null;
+ try{assignAccount(await api('account',{},true))}
+ catch(e){problem=e;assignAccount({user:null,saved:[],progress:{}})}
+ finally{accountLoading=false;$('#account-status').textContent='';refreshAccountView();if(problem)fail(problem)}
+}
+document.onclick=async e=>{
+ let b=e.target.closest('[data-act]');if(!b)return;e.preventDefault();let [a,id]=b.dataset.act.split(':');
+ if(a==='close')return modal.close();
+ if(a==='detail')return show(id);
+ if(a==='ask')return render('AI Assistant','What are the requirements for '+id+'?');
+ if(a==='logout')return accountAction('Signing out…',async()=>{await api('logout');pending='';assignAccount({user:null,saved:[],progress:{}});render('Home')});
+ if(a==='save'){
+ if(accountBusy||accountLoading)return;
+ if(!db.user){pending=id;return render('Sign in')}
+ let on=!db.saved.includes(id);if(!on&&db.progress[id]&&!confirm('Remove this saved item and delete its tracking history?'))return;
+ return accountAction(on?'Saving opportunity…':'Removing opportunity…',async()=>{
+ const previous=db.saved.slice(),oldProgress=db.progress[id];
+ // Optimistic visual update is marked pending until the database confirms it.
+ markSaved(id,on);refreshAccountView();
+ try{
+ const ack=await api('save',{id,on});
+ if(ack.id!==id||ack.on!==on)throw Error('Save response could not be confirmed.')
+ }catch(e){
+ db.saved=previous;
+ if(oldProgress)db.progress[id]=oldProgress;else delete db.progress[id];
+ // Reconcile if a response was lost after the transaction committed.
+ try{assignAccount(await api('account',{},true))}catch{}
+ refreshAccountView();throw Error(e.message+' Check your shortlist before retrying.')
+ }
+ },on?'Opportunity saved.':'Opportunity removed.')
+ }
+ if(!['Sign in','Register'].includes(a))pending='';render(a)
+}
+document.onsubmit=async e=>{
+ e.preventDefault();let f=e.target,d=Object.fromEntries(new FormData(f)),out=$('#results');
+ if(f.id.startsWith('track'))return accountAction('Saving tracker…',async()=>{
+ const id=f.id.slice(5),ack=await api('progress',{...d,id});
+ markSaved(id,true);db.progress[id]=[ack.stage,ack.exam];refreshAccountView()
+ },'Tracker updated.');
+ if(f.id==='find')return render('Search',d.q);
+ if(f.id==='auth'){
+ const mode=page==='Register'?'signup':'login',target=pending;
+ return accountAction('Connecting to your account…',async()=>{
+ await api(mode,d);assignAccount(await api('account',{},true));pending='';render('Saved');
+ if(target){await api('save',{id:target,on:true});markSaved(target,true);refreshAccountView()}
+ })
+ }
+ out.textContent='Searching saved records…';out.scrollIntoView({block:'nearest'});e.submitter.disabled=true;
+ try{
+ if(f.id==='profile'){
+ let r=await api('matches',d);out.innerHTML=['scheme','vacancy'].map(kind=>'<h2>'+(kind==='scheme'?'Schemes':'Open recruitment notices')+'</h2><div class=grid>'+r.results.filter(x=>lookup[x.id].kind===kind).map(x=>'<div>'+card(lookup[x.id])+'<details><summary>'+esc(x.label)+' · Why?</summary><ul>'+x.reasons.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul></details></div>').join('')+'</div>').join('')
+ }else{let r=await api('ask',d);out.innerHTML='<pre class=panel>'+esc(r.answer)+'</pre><h2>Retrieved records</h2>'+grid(r.ids.map(id=>lookup[id]).filter(Boolean))}
+ }catch(err){out.textContent=err.message}finally{e.submitter.disabled=false;syncAccountControls()}
+}
+boot('Home')
+</script></html>

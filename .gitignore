@@ -1,0 +1,21 @@
+# Credentials and private files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sqlite*
+*.db
+*.log
+# Generated model and embeddings (built from verified public data at deploy time)
+.runtime/
+# Python / development artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.pytest_cache/
+review/
+catalog-backup-*/
+before-catalog-*/
